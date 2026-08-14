@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Compteur — Mini-projets DOM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page page--project">
+    <a class="back-link" href="index.html">Retour à l'accueil</a>
+
+    <header class="project-header">
+      <p class="eyebrow">Mini-projet 01</p>
+      <h1>Compteur</h1>
+      <p class="lead">
+        Clique sur les boutons pour faire varier le nombre. Sa couleur
+        change automatiquement selon qu'il est négatif, nul ou positif.
+      </p>
+    </header>
+
+    <section class="counter-panel" aria-live="polite">
+      <p class="counter-display" id="counterValue">0</p>
+
+      <div class="btn-row">
+        <button class="btn btn--danger" id="btnDecrement" type="button" aria-label="Décrémenter">
+          −
+        </button>
+        <button class="btn btn--ghost" id="btnReset" type="button">
+          Réinitialiser
+        </button>
+        <button class="btn btn--success" id="btnIncrement" type="button" aria-label="Incrémenter">
+          +
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="compteur.js"></script>
+</body>
+</html>

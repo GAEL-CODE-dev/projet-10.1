@@ -1,0 +1,53 @@
+# Compteur & Générateur de couleurs
+
+Deux mini-projets pour découvrir la manipulation du DOM et les événements
+en JavaScript.
+
+## Structure
+
+```
+    index.html                       
+    style.css                    
+    compteur.jss
+    generateur-couleurs.js
+     compteur.html
+     generateur-couleurs.html
+```
+
+## Lancer le projet
+
+Aucune installation nécessaire : ouvre `index.html` dans un navigateur,
+ou utilise l'extension "Live Server" de VS Code pour le rechargement
+automatique.
+
+## Ce que fait chaque mini-projet
+
+**Compteur** (`compteur.html`)
+- Boutons `+`, `−` et Réinitialiser qui modifient un nombre affiché.
+- Le nombre change de couleur selon son signe : vert (positif),
+  rouge (négatif), gris (zéro), via `classList`.
+
+**Générateur de couleurs** (`generateur-couleurs.html`)
+- Un clic génère une couleur RGB aléatoire et l'applique en fond de page.
+- Le code hexadécimal généré est affiché en police monospace,
+  sélectionnable, avec un bouton pour le copier.
+- Bonus : la couleur du texte (clair/foncé) s'adapte automatiquement à
+  la luminosité du fond, pour rester lisible.
+
+## Compétences travaillées
+
+- `document.querySelector`
+- `addEventListener("click", ...)`
+- `textContent`, `element.style`, `classList`
+
+## Publier sur GitHub
+
+```bash
+cd dom-mini-projects
+git init
+git add .
+git commit -m "Mini-projets DOM : compteur et générateur de couleurs"
+git branch -M main
+git remote add origin https://github.com/<ton-utilisateur>/dom-mini-projects.git
+git push -u origin main
+```

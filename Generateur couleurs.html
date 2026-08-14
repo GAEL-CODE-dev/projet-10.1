@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Générateur de couleurs — Mini-projets DOM</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="colorBody">
+  <main class="page page--project">
+    <a class="back-link" href="index.html">Retour à l'accueil</a>
+
+    <header class="project-header">
+      <p class="eyebrow">Mini-projet 02</p>
+      <h1>Générateur de couleurs</h1>
+      <p class="lead">
+        Clique sur le bouton pour changer le fond de la page avec une
+        couleur aléatoire, et découvre son code hexadécimal.
+      </p>
+    </header>
+
+    <section class="color-panel">
+      <p class="color-code" id="colorCode">#FFFFFF</p>
+
+      <div class="btn-row">
+        <button class="btn btn--primary" id="btnGenerate" type="button">
+          Générer une couleur
+        </button>
+        <button class="btn btn--ghost" id="btnCopy" type="button">
+          Copier le code
+        </button>
+      </div>
+
+      <p class="hint" id="copyHint" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="generateur couleurs.js"></script>
+</body>
+</html>
